@@ -1,0 +1,54 @@
+```gitignore
+# -----------------------------
+# Obsidian vault Git ignore
+# -----------------------------
+
+# Obsidian trash
+/.trash/
+.trash/
+
+# Optional manual trash folders
+/Trash/
+/trash/
+
+# Obsidian local workspace state
+# These store which panes/tabs/files were open, window layout, etc.
+# .obsidian/workspace.json
+# .obsidian/workspace-mobile.json
+# .obsidian/workspace-*.json
+
+# Obsidian cache / temporary files
+.obsidian/cache/
+.obsidian/tmp/
+.obsidian/.cache/
+
+# Obsidian Sync / conflict artifacts
+*.sync-conflict-*
+*conflicted copy*
+*Conflict*
+
+# OS-generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Editor / swap / temp files
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# Logs
+*.log
+
+# Local environment files, just in case
+.env
+.env.*
+```
